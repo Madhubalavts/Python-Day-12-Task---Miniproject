@@ -1,0 +1,16 @@
+{
+    "transactions": [
+        {
+            "type": "income",
+            "amount": 20000.0,
+            "description": "salary",
+            "date": "2025-11-09 23:08:03"
+        },
+        {
+            "type": "expense",
+            "amount": 2000.0,
+            "description": "shopping",
+            "date": "2025-11-09 23:08:21"
+        }
+    ]
+}
